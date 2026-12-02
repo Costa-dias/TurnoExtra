@@ -36,7 +36,7 @@
     "@babel/core": "^7.26.0",
     "@babel/helpers": "^7.26.0",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     },
     "cross-spawn": "7.1.2"
   }
