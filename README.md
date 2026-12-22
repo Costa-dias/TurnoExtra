@@ -1,6 +1,6 @@
 # TURNO EXTRA — Agenda de serviços
 
-**Versão 2.2.0 · atualizado em 07/11/2026**
+**Versão 2.2.0 · documentação revisada em 22/12/2026**
 
 ## Recursos da versão atual
 
@@ -102,3 +102,8 @@ No TurnoExtra: Configurações → Transferir recebimentos para o Dashboard. No 
 ## Recebimentos e conferência (2.2.0)
 
 Use Editar em um recebimento, aplique a correção e salve o serviço. O identificador é mantido; a reimportação no Dashboard atualizado aparece como alteração, não como uma receita nova. A exportação de recebimentos agora gera um arquivo completo versão 2, inclusive sem recebimentos. Atualize o Dashboard para 2.2.0 antes de importar. O JSON não é criptografado.
+
+
+## Manutenção de segurança — 21/12/2026
+
+As regras do repositório foram reforçadas para ignorar arquivos locais de ambiente e credenciais, com deduplicação das regras correspondentes. O deploy estático no Render foi concluído com status `live`. Esta manutenção não altera dados armazenados localmente nem muda a versão funcional do produto.
